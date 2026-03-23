@@ -1,0 +1,23 @@
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "3001:3001"
+    env_file:
+      - ./backend/.env
+    environment:
+      - BACKEND_PORT=3001
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
+
+  # smee.io webhook tunnel
+  tunnel:
+    image: node:18-alpine
+    command: npx smee-client --url https://smee.io/Ol9PBgOanpyX1q --target http://backend:3001/api/webhooks
+    depends_on:
+      - backend
