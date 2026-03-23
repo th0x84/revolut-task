@@ -116,7 +116,7 @@ revolut-pay/
 1. Clone the repo and cd into it:
 
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/th0x84/revolut-task.git
    cd revolut-pay
    ```
 

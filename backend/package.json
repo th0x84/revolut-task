@@ -18,7 +18,7 @@
   "type": "commonjs",
   "repository": {
     "type": "git",
-    "url": "https://github.com/th0x84/payment-project.git"
+    "url": "https://github.com/th0x84/revolut-task.git"
   },
   "dependencies": {
     "cors": "^2.8.6",
